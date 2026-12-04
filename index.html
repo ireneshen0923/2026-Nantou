@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>南投兩天一夜・四台車隊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F6F1E6;--ink:#3E3A39;--pk:#D3A89B;--yl:#DCC490;--bl:#B2C6C9;--gr:#BCC5A6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Huninn","Noto Sans TC","PingFang TC",sans-serif;line-height:1.6;font-size:16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:3px solid var(--ink);display:flex;gap:6px;padding:8px 10px;overflow-x:auto;align-items:center}
+nav b{white-space:nowrap;margin-right:4px}
+nav a{white-space:nowrap;text-decoration:none;border:3px solid var(--ink);border-radius:999px;padding:2px 12px;background:var(--yl);font-size:14px}
+nav a:nth-of-type(2){background:var(--bl)}nav a:nth-of-type(3){background:var(--gr)}nav a:nth-of-type(4){background:var(--pk)}
+main{max-width:640px;margin:0 auto;padding:14px 14px 50px}
+section{margin-top:28px}
+h2{font-size:22px;margin:0 0 12px;display:inline-block;background:var(--yl);border:3px solid var(--ink);border-radius:999px;padding:0 16px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:24px;padding:14px;box-shadow:4px 4px 0 var(--ink)}
+.hero{background:var(--bl);border:3px solid var(--ink);border-radius:32px;overflow:hidden;box-shadow:4px 4px 0 var(--ink)}
+.hero>svg{display:block;width:100%;height:auto}
+.hero .t{background:var(--bg);border-top:3px solid var(--ink);padding:14px;text-align:center}
+.hero h1{margin:0;font-size:28px}.hero p{margin:4px 0 10px}
+.cd{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center}
+.cd .n{background:var(--pk);border:3px solid var(--ink);border-radius:18px;padding:0 14px;font-size:26px}
+input[type=date]{font:inherit;border:3px solid var(--ink);border-radius:14px;padding:2px 8px;background:#fff;color:var(--ink)}
+.go{display:grid;gap:10px}.row{display:flex;gap:10px;align-items:center}
+.pill{display:inline-block;border:3px solid var(--ink);border-radius:999px;padding:0 10px;font-size:13px;margin:2px 4px 2px 0;background:var(--bg)}
+.tabs{display:flex;gap:8px;margin-bottom:14px}
+.tabs button{flex:1;font:inherit;font-size:17px;border:3px solid var(--ink);border-radius:20px;background:var(--bg);color:var(--ink);padding:6px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--pk);box-shadow:3px 3px 0 var(--ink)}
+.tl{position:relative;padding-left:20px;border-left:3px dashed var(--ink);margin-left:10px}
+.tl.pop>*{animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}.tl.pop>*:nth-child(2){animation-delay:.06s}.tl.pop>*:nth-child(3){animation-delay:.12s}.tl.pop>*:nth-child(4){animation-delay:.18s}.tl.pop>*:nth-child(n+5){animation-delay:.24s}
+@keyframes pop{0%{transform:scale(.8) translateY(14px);opacity:0}100%{transform:none;opacity:1}}
+.st{position:relative;margin-bottom:12px}
+.st::before{content:"";position:absolute;left:-32px;top:16px;width:18px;height:18px;border-radius:50%;background:var(--yl);border:3px solid var(--ink)}
+.st .card{display:flex;gap:12px}
+.th{flex:0 0 76px;height:76px;border:3px solid var(--ink);border-radius:20px;overflow:hidden}
+.th svg{width:100%;height:100%;display:block}
+.tm{font-size:14px;background:var(--ink);color:var(--bg);border-radius:999px;padding:0 10px;display:inline-block}
+.st h3{margin:4px 0 2px;font-size:18px}.st p{margin:2px 0;font-size:14px}
+.must{background:var(--pk);border:3px solid var(--ink);border-radius:999px;padding:0 8px;font-size:12px;margin-left:6px;vertical-align:2px}
+.map{font-size:13px;display:inline-block;margin-top:4px;background:var(--bl);border:3px solid var(--ink);border-radius:999px;padding:0 10px;text-decoration:none}
+.tag{display:inline-block;border:3px solid var(--ink);border-radius:999px;padding:0 9px;font-size:13px}
+.car{background:var(--gr)}.walk{background:var(--yl)}
+.drive{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+.drive .tt{border-bottom:3px dotted var(--ink)}
+ul.todo{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.todo label{display:flex;gap:10px;align-items:center;border:3px solid var(--ink);border-radius:18px;padding:6px 12px;background:#fff;cursor:pointer}
+.todo input{appearance:none;width:24px;height:24px;border:3px solid var(--ink);border-radius:8px;background:var(--bg);flex:none;margin:0;display:grid;place-content:center}
+.todo input:checked{background:var(--gr)}.todo input:checked::after{content:"✓";font-size:16px;line-height:1}
+.todo input:checked+span{text-decoration:line-through;opacity:.55}
+.dogs svg{width:100%;height:auto}
+footer{text-align:center;font-size:13px;margin-top:30px}
+.cloud{animation:drift 14s ease-in-out infinite alternate}.cloud2{animation-duration:19s}
+
+.boat{animation:bob 3s ease-in-out infinite}.carm{animation:bob 1.2s ease-in-out infinite}
+.tail{transform-box:fill-box;transform-origin:0 100%;animation:wag .5s ease-in-out infinite alternate}
+.bounce{animation:bob 2s ease-in-out infinite}
+@keyframes drift{to{transform:translateX(40px)}}@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:translateY(-4px)}}@keyframes wag{to{transform:rotate(-22deg)}}
+
+.card,.hero{box-shadow:none}.card{border-radius:30px 26px 32px 24px}.hero{border-radius:36px 32px 38px 30px}
+.st:nth-child(odd) .card{transform:rotate(-.3deg)}.st:nth-child(even) .card{transform:rotate(.3deg)}
+h2{background:var(--bg);border-radius:999px;position:relative;padding:0 18px 0 34px}
+h2::before{content:"";position:absolute;left:8px;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--pk);border:3px solid var(--ink)}
+#days h2::before{background:var(--yl)}#todo h2::before{background:var(--gr)}#stay h2::before{background:var(--bl)}
+.tabs button[aria-selected=true]{box-shadow:none}
+.st::before{border-radius:50%;background:var(--pk)}.st:nth-child(4n+3)::before{background:var(--bl)}.st:nth-child(4n+1)::before{background:var(--gr)}
+.hero .t{background:var(--bg)}.hero h1{letter-spacing:3px;font-weight:400}
+.conv{animation:slide 6s ease-in-out infinite alternate}.c2{animation-duration:19s}.bird{animation:bob 2.4s ease-in-out infinite}
+@keyframes slide{to{transform:translateX(60px)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="tree" viewBox="0 0 30 40"><rect x="13" y="22" width="4" height="16" fill="#3E3A39"/><circle cx="15" cy="15" r="12" fill="var(--c,#BCC5A6)" stroke="#3E3A39" stroke-width="3"/></symbol>
+<symbol id="pag" viewBox="-20 0 40 62"><path d="M0 2v10" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/><rect x="-5" y="22" width="10" height="9" fill="#D3A89B" stroke="#3E3A39" stroke-width="3"/><path d="M-9 23l9-10 9 10z" fill="#DCC490" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><rect x="-7" y="32" width="14" height="9" fill="#D3A89B" stroke="#3E3A39" stroke-width="3"/><path d="M-13 33l13-9 13 9z" fill="#DCC490" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><rect x="-9" y="42" width="18" height="14" fill="#D3A89B" stroke="#3E3A39" stroke-width="3"/><path d="M-18 44l18-10 18 10z" fill="#DCC490" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><rect x="-14" y="56" width="28" height="5" rx="2" fill="#F6F1E6" stroke="#3E3A39" stroke-width="3"/></symbol>
+<symbol id="car" viewBox="0 0 50 30"><rect x="2" y="10" width="46" height="14" rx="6" fill="var(--c)" stroke="#3E3A39" stroke-width="3"/><path d="M12 11l5-8h16l6 8z" fill="#F6F1E6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><circle cx="14" cy="25" r="5" fill="#3E3A39"/><circle cx="37" cy="25" r="5" fill="#3E3A39"/></symbol>
+<symbol id="i-game" viewBox="0 0 76 76"><rect width="76" height="76" fill="#DCC490"/><rect x="8" y="20" width="60" height="36" rx="9" fill="#F6F1E6" stroke="#3E3A39" stroke-width="3"/><path d="M17 20h6v36h-6a9 9 0 0 1-9-9V29a9 9 0 0 1 9-9z" fill="#D3A89B" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><path d="M59 20h-6v36h6a9 9 0 0 0 9-9V29a9 9 0 0 0-9-9z" fill="#B2C6C9" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><rect x="26" y="25" width="24" height="26" rx="3" fill="#3E3A39"/><path d="M38 30l2.5 5 5.5.8-4 3.9 1 5.5-5-2.6-5 2.6 1-5.5-4-3.9 5.5-.8z" fill="#DCC490"/></symbol>
+<symbol id="i-food" viewBox="0 0 76 76"><rect width="76" height="76" fill="#DCC490"/><path d="M14 36h48q0 22-24 22T14 36z" fill="#D3A89B" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><path d="M26 28q-4-6 0-10M38 28q-4-6 0-10M50 28q-4-6 0-10" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/><path d="M52 10l-10 28" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="i-lake" viewBox="0 0 76 76"><rect width="76" height="76" fill="#B2C6C9"/><circle cx="58" cy="18" r="9" fill="#DCC490" stroke="#3E3A39" stroke-width="3"/><path d="M0 52l18-24 16 18 14-14 28 20v24H0z" fill="#BCC5A6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><path d="M8 62q8-5 16 0t16 0 16 0" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="i-jungle" viewBox="0 0 76 76"><rect width="76" height="76" fill="#BCC5A6"/><path d="M38 70V30" stroke="#3E3A39" stroke-width="4"/><path d="M38 34q-26-4-28-22 20 0 28 22zM38 34q26-4 28-22-20 0-28 22z" fill="#DCC490" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><circle cx="54" cy="56" r="7" fill="#D3A89B" stroke="#3E3A39" stroke-width="3"/></symbol>
+<symbol id="i-bed" viewBox="0 0 76 76"><rect width="76" height="76" fill="#D3A89B"/><path d="M10 60V28M10 50h56v10M66 50V38q0-6-6-6H30v18" fill="none" stroke="#3E3A39" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><rect x="14" y="36" width="14" height="10" rx="5" fill="#F6F1E6" stroke="#3E3A39" stroke-width="3"/><path d="M52 12l4 8 8 1-6 6 2 8-8-4-8 4 2-8-6-6 8-1z" fill="#DCC490" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/></symbol>
+<symbol id="i-home" viewBox="0 0 76 76"><rect width="76" height="76" fill="#B2C6C9"/><path d="M12 38L38 14l26 24v26H12z" fill="#F6F1E6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><path d="M8 40L38 12l30 28" fill="none" stroke="#3E3A39" stroke-width="3.5" stroke-linecap="round"/><rect x="31" y="46" width="14" height="18" rx="4" fill="#D3A89B" stroke="#3E3A39" stroke-width="3"/></symbol>
+</defs></svg>
+
+<nav><b>🐾 南投</b><a href="#top">首頁</a><a href="#info">集合</a><a href="#days">行程</a><a href="#todo">待辦</a></nav>
+<main id="top">
+<div class="hero">
+<svg viewBox="0 0 400 290" role="img" aria-label="日月潭、慈恩塔與四台車的車隊">
+<rect width="400" height="290" fill="#B2C6C9"/>
+<g class="sun"><circle cx="322" cy="56" r="20" fill="#DCC490" stroke="#3E3A39" stroke-width="3"/></g>
+<g class="cloud" fill="#F6F1E6" stroke="#3E3A39" stroke-width="3"><path d="M150 70q0-14 14-14 6-10 20-5 12 0 14 12 10 2 8 12h-52q-6-2 2-5z"/></g>
+<g class="cloud c2" fill="#F6F1E6" stroke="#3E3A39" stroke-width="3"><path d="M20 40q0-10 10-10 5-8 16-4 9 0 10 10 7 2 5 9H18q-4-2 2-5z"/></g>
+<g class="bird" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"><path d="M236 36q6-8 12 0q6-8 12 0"/><path d="M262 58q5-6 10 0q5-6 10 0"/></g>
+<path d="M-10 160q50-80 110-40 40-50 100 0 50-30 100 20 50-10 100 40v40H-10z" fill="#BCC5A6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+<use href="#pag" x="70" y="62" width="40" height="62"/>
+<use href="#tree" x="140" y="110" width="26" height="34" style="--c:#BCC5A6"/><use href="#tree" x="272" y="104" width="30" height="40" style="--c:#DCC490"/><use href="#tree" x="306" y="116" width="24" height="32" style="--c:#BCC5A6"/>
+<path d="M0 176q200-12 400 0v62H0z" fill="#F6F1E6" stroke="#3E3A39" stroke-width="3"/>
+<path d="M24 190q16-7 32 0t32 0M180 198q16-7 32 0t32 0M300 188q16-7 32 0t32 0" fill="none" stroke="#B2C6C9" stroke-width="3" stroke-linecap="round"/>
+<g class="boat"><path d="M120 196h46l-8 13h-30z" fill="#D3A89B" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/><path d="M143 196v-22l15 22z" fill="#DCC490" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/></g>
+<path d="M0 236h400v54H0z" fill="#BCC5A6" stroke="#3E3A39" stroke-width="3"/>
+<rect x="-4" y="248" width="408" height="30" fill="#DCC490" stroke="#3E3A39" stroke-width="3"/><path d="M0 263h400" stroke="#3E3A39" stroke-width="3" stroke-dasharray="14 12"/>
+<g class="conv"><g class="carm"><use href="#car" x="30" y="242" width="50" height="30" style="--c:#D3A89B"/></g><g class="carm" style="animation-delay:.2s"><use href="#car" x="96" y="242" width="50" height="30" style="--c:#B2C6C9"/></g><g class="carm" style="animation-delay:.4s"><use href="#car" x="162" y="242" width="50" height="30" style="--c:#F6F1E6"/></g><g class="carm" style="animation-delay:.6s"><use href="#car" x="228" y="242" width="50" height="30" style="--c:#BCC5A6"/></g></g>
+</svg>
+<div class="t"><h1>南投兩天一夜</h1><p>12/5（六）– 12/6（日）・8 人 4 台車 ＋ Emma 與咘咘</p>
+<div class="cd" id="cd"><label>出發日 <input type="date" id="dt"></label><span class="n" id="cdn">選日期倒數</span></div></div>
+</div>
+
+<section id="info"><h2>出發資訊</h2>
+<div class="card go">
+<div class="row"><span class="tag car">🚗 自駕 ×4</span><span class="tag walk">🐕 狗推車 ×2</span></div>
+<div><b>集合：</b>Day 1 11:00 山影人宅（10:00 營業）</div>
+<div><b>成員：</b>5 男 3 女＋柯基 Emma＋薩摩耶 咘咘</div>
+<div><b>訂位：</b><span class="pill">午餐 山影人宅 11:00</span><span class="pill">晚餐 烏布雨林 17:00</span><span class="pill">D2 虎嘯山嵐 11:30</span></div>
+</div></section>
+
+<section id="days"><h2>每日行程</h2>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-d="0">Day 1</button><button role="tab" aria-selected="false" data-d="1">Day 2</button></div>
+<div id="tl" class="tl"></div>
+<p style="font-size:12px">＊車程為粗略估算，出發前請以 Google Maps 即時路況為準。</p></section>
+
+<section id="todo"><h2>待辦清單</h2><ul class="todo" id="td"></ul></section>
+
+<section id="stay"><h2>住宿</h2>
+<div class="card" style="display:flex;gap:12px"><div class="th"><svg viewBox="0 0 76 76"><use href="#i-bed"/></svg></div>
+<div><h3 style="margin:0">踏踏旅宿</h3><p style="margin:2px 0;font-size:14px">入住 15:00 後・退房 11:00 前</p><p style="margin:2px 0;font-size:14px">8 人＋2 狗，記得確認寵物入住規定。</p><a class="map" href="https://maps.app.goo.gl/sTYQzBuVvcbuzTgLA" target="_blank" rel="noopener">📍 地圖</a></div></div></section>
+<footer>🐾 玩得開心，狗狗要牽好～</footer>
+</main>
+<script>
+var G=function(a){return"https://maps.app.goo.gl/"+a};
+var D=[[
+{t:"11:00",n:"山影人宅",i:"food",m:1,d:"午餐集合・10:00 營業。已訂位 8 大人 2 狗（有推車），要訂金、先點餐（可轉帳、LINE Pay）",u:G("iiXnaSQNPxGCkH9u9")},
+{go:"約 30 分（估）",tg:"car",tx:"自駕"},
+{t:"下午",n:"日月潭",i:"lake",m:1,d:"慢慢吃飽去日月潭，散步看風景",u:G("985zUscXnYbNMJSG6")},
+{go:"約 15 分（估）",tg:"car",tx:"自駕"},
+{t:"17:00",n:"烏布雨林",i:"jungle",d:"晚餐（11:20–19:00）。已訂位 8 大人 2 狗，僅收現金！",u:G("nqpChJZ1DUNoS5Zq6")},
+{go:"約 10 分（估）",tg:"car",tx:"自駕"},
+{t:"15:00 後入住",n:"踏踏旅宿",i:"bed",d:"吃飽回旅宿耍廢。入住 15:00 後，退房 11:00 前",u:G("sTYQzBuVvcbuzTgLA")},
+{t:"晚上",n:"Switch 熱血之夜",i:"game",m:1,d:"在民宿開打！明星大亂鬥對戰＋Just Dance 一起跳，熱血一下"}],
+[
+{t:"11:00 前",n:"退房",i:"bed",d:"記得檢查行李與狗狗用品"},
+{go:"約 30 分（估）",tg:"car",tx:"自駕"},
+{t:"11:30",n:"虎嘯山嵐",i:"food",m:1,d:"午餐（10:30–18:00）。已線上訂位 8 大人 2 狗（有推車）",u:G("bp8WhhUFZJx3wDzK7")},
+{go:"約 15 分（估）",tg:"car",tx:"自駕"},
+{t:"下午",n:"鯉魚潭",i:"lake",d:"吃飽去散步，帶狗狗推車與水",u:G("KYzem7TtoY7Ni7Qy6")},
+{go:"依各自住處",tg:"car",tx:"自駕"},
+{t:"晚上",n:"回到溫暖的家 🏡",i:"home",d:"平安到家，狗狗呼呼大睡"}]];
+var tl=document.getElementById("tl");
+function show(k){tl.className="tl";void tl.offsetWidth;tl.className="tl pop";
+tl.innerHTML=D[k].map(function(s){
+if(s.go)return'<div class="drive"><span class="tag '+(s.tg)+'">'+(s.tg=="car"?"🚗 ":"🚶 ")+s.tx+'</span><span class="tt">車程 '+s.go+'</span></div>';
+return'<div class="st"><div class="card"><div class="th"><svg viewBox="0 0 76 76"><use href="#i-'+s.i+'"/></svg></div><div><span class="tm">'+s.t+'</span><h3>'+s.n+(s.m?'<span class="must">必去</span>':'')+'</h3><p>'+s.d+'</p>'+(s.u?'<a class="map" href="'+s.u+'" target="_blank" rel="noopener">📍 地圖</a>':'')+'</div></div></div>'}).join("");
+document.querySelectorAll(".tabs button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.d==k)})}
+document.querySelectorAll(".tabs button").forEach(function(b){b.onclick=function(){show(+b.dataset.d)}});show(0);
+var L=["帶足現金（烏布雨林僅收現金）","山影人宅訂金轉帳／LINE Pay","Emma＆咘咘的推車 ×2 上車","牽繩、便袋、水碗、飼料","Emma＆咘咘的證件與防蚤蜱","駕照行照・油加滿・ETC","防曬、雨具、薄外套","行動電源與車隊群組","分配四台車的乘客","Switch 主機、底座、HDMI 線、充電器","Joy-Con／手把夠 8 人輪流（Just Dance 可用手機當控制器）","確認旅宿電視能接 Switch","明星大亂鬥、Just Dance 遊戲片或帳號"];
+var S={};try{S=JSON.parse(localStorage.getItem("ntd")||"{}")}catch(e){}
+document.getElementById("td").innerHTML=L.map(function(x,i){return'<li><label><input type="checkbox" data-i="'+i+'"'+(S[i]?" checked":"")+'><span>'+x+'</span></label></li>'}).join("");
+document.getElementById("td").onchange=function(e){S[e.target.dataset.i]=e.target.checked;try{localStorage.setItem("ntd",JSON.stringify(S))}catch(x){}};
+var dt=document.getElementById("dt"),cn=document.getElementById("cdn");
+function cd(){if(!dt.value){cn.textContent="選日期倒數";return}var a=new Date(dt.value+"T00:00:00"),n=new Date();n.setHours(0,0,0,0);var d=Math.round((a-n)/864e5);cn.textContent=d>1?"還有 "+d+" 天":d==1?"明天出發！":d==0?"今天出發！":"旅程已結束"}
+try{dt.value=localStorage.getItem("ndt")||""}catch(e){}if(!dt.value)dt.value="2026-12-05";cd();
+dt.onchange=function(){try{localStorage.setItem("ndt",dt.value)}catch(e){}cd()};
+</script></body></html>
